@@ -6,6 +6,4 @@
 ***
 **联系方式：**     
 **Twitter:** [@zihl_kdt](https://twitter.com/zihl_kdt)    
-**Email:** zihleung@hotmail.com
-
 ***
